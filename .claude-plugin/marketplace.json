@@ -1,0 +1,20 @@
+{
+  "name": "titan-editing-os",
+  "owner": {
+    "name": "Prep Titans",
+    "email": "support@preptitans.org"
+  },
+  "description": "Titan Editing OS: build your editing playbook, then edit raw talking-head clips into finished reels.",
+  "plugins": [
+    {
+      "name": "titan-editing-os-setup",
+      "version": "0.7.2",
+      "description": "Installs Titan Editing OS with your licence key.",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/tayyabali123/titan-editing-os-setup/releases/download/v0.7.2/titan-editing-os-setup-0.7.2.zip",
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    }
+  ]
+}

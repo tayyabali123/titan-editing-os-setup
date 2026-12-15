@@ -1,0 +1,11 @@
+{
+  "name": "titan-editing-os-setup",
+  "version": "0.7.2",
+  "description": "Installs Titan Editing OS: enter your licence key and setup installs the editor and its skills.",
+  "author": {
+    "name": "Prep Titans",
+    "email": "support@preptitans.org",
+    "url": "https://preptitans.org"
+  },
+  "repository": "https://github.com/tayyabali123/titan-editing-os-setup"
+}
